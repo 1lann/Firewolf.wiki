@@ -14,4 +14,8 @@ bottom-box=
 background=
 text-color=
 
-After each of the '='s, you can put a color to instruct Firewolf to color that particular item that particular color. The name you type is the same as if you were referencing the colors API. For exmample:
+After each of the '='s, you can put a color to instruct Firewolf to color that particular item that particular color. The name you type is the same as if you were referencing the colors API. For example:
+top-box=red
+will color the top box that appears in Firewolf red.
+
+## 
