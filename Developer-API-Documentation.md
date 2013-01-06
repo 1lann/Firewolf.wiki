@@ -6,24 +6,36 @@ This is the complete documentation of all the API functions available to website
 `centerPrint(string text)`
 
 `cPrint(string text)`
+
 `centerWrite(string text)`
+
 `cWrite(string text)`
+
 `leftPrint(string text)`
+
 `lPrint(string text)`
+
 `leftWrite(string text)`
+
 `lWrite(string text)`
+
 `rightPrint(string text)`
 `rPrint(string text)`
+
 `rightWrite(string text)`
+
 `rWrite(string text)`
+
 `clearArea()`
 
 ## User Input
 `prompt(table list[, string direction])`
+
 `scrollingPrompt(table list, integer x, integer y, integer length[, integer width])`
 
 ## Downloading
 `urlDownload(string url)`
+
 `pastebinDownload(string code)`
 
 ## Other
@@ -33,36 +45,50 @@ This is the complete documentation of all the API functions available to website
 
 ## Drawing
 `centerPrint(string text) OR cPrint(string text)`
-Prints the string `text` to the center of the screen
-Returns nothing
+
+Prints the string `text` to the center of the screen.
+Returns nothing.
+
 
 `centerWrite(string text) OR cWrite(string text)`
-Writes the string `text` to the center of the screen
-Returns nothing
+
+Writes the string `text` to the center of the screen.
+Returns nothing.
+
 
 `leftPrint(string text) OR lPrint(string text)`
-Prints the string `text` to the left of the screen
-Returns nothing
+
+Prints the string `text` to the left of the screen.
+Returns nothing.
+
 
 `leftWrite(string text) OR lWrite(string text)`
-Writes the string `text` to the left of the screen
-Returns nothing
+
+Writes the string `text` to the left of the screen.
+Returns nothing.
+
 
 `rightPrint(string text) OR rPrint(string text)`
-Prints the string `text` to the right of the screen
-Returns nothing
+
+Prints the string `text` to the right of the screen.
+Returns nothing.
+
 
 `rightWrite(string text) OR rWrite(string text)`
-Writes the string `text` to the right of the screen
-Returns nothing
+
+Writes the string `text` to the right of the screen.
+Returns nothing.
+
 
 `clearArea()`
-Clears the screen, and redraws the address bar
-Returns nothing
+
+Clears the screen, and redraws the address bar. `term.clear()` has the same effect.
+Returns nothing.
 
 ## User Input
 
 `prompt(table list[, string direction])`
+
 Prompts the user to select an option from the table `list`
 `list` must be formatted like: `{ { [1st option name], [1st option x location], [1st option y location] }, { [2nd option name], [2nd option x location], [2nd option y location] }, ... }`.
 `list` example: `{ { "First Option", 1, 3 }, { "Second Option", 1, 5 }, { "Third Option", 1, 7 } }`.
@@ -70,7 +96,9 @@ Prompts the user to select an option from the table `list`
 Returns the name of the selected option.
 Example usage: `local selectedOptionName = prompt({{"Option 1", 1, 3}, {"Option 2", 1, 5}}, "vertical")`
 
+
 `scrollingPrompt(table list, integer x, integer y, integer length[, integer width])`
+
 Prompts the user to select an option from a vertically arranged list of options that will scroll up or down.
 `list` must be a table of strings to display.
 `x` is the starting x location of the prompt.
@@ -82,10 +110,13 @@ Returns the name of the selected option.
 ## Downloading
 
 `urlDownload(string url)`
+
 Prompts the user to download a file from the URL `url`. 
 `url` must begin with `http://`.
 Returns the file path the user selected to store the file at, or nil if the download failed.
 
+
 `pastebinDownload(string code)`
+
 Prompts the user to download a file with the code `code` from Pastebin.
 Returns the file path the user selected to store the file at, or nil if the download failed.
