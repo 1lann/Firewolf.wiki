@@ -42,7 +42,7 @@ Your website can have more than the default `home` page. If you return to the sh
 
 Here is an example script for a homepage of a site:
 
-`term.setBackgroundColor(colors.gray)
+```term.setBackgroundColor(colors.gray)
 term.setTextColor(colors.red)
 term.clear()
 term.setCursorPos(1, 1)
@@ -64,4 +64,4 @@ elseif opt == "I want to know how epic this page is!" then
   write("It is very epic. Beyond your")
   term.setCursorPos(5, 9)
   write("comprehension!")
-end`
+end```
