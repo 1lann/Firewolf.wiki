@@ -1,9 +1,11 @@
-Welcome to the firewolf wiki!
+Welcome to the Firewolf Wiki Site!
 
-The current version of Firefox is v2.0
+Here is a collection of documentation and tutorials for using and developing for Firewolf.
 
 ***
 
-Head over to the [APIs](https://github.com/1lann/Firewolf/wiki/APIs) section to see help on APIs
+Tutorials to come soon!
 
-Head over to the [What's New](https://github.com/1lann/Firewolf/wiki/What's-New) section to see what's new in the latest version of firefox!
+Head over to the [API Documentation](https://github.com/1lann/Firewolf/wiki/APIs) section in this Wiki to see the documentation on all the functions available to developers through the Firewolf Developer's API.
+
+Head over to the [Change Log](http://firewolf.webege.com/website/changelog.html) section on the Firewolf website to see a list of revisions, bug fixes, improvements and additions to each version of Firewolf.
