@@ -121,3 +121,10 @@ Returns the file path the user selected to store the file at, or nil if the down
 
 Prompts the user to download a file with the code `code` from Pastebin.
 Returns the file path the user selected to store the file at, or nil if the download failed.
+
+## Other
+
+`redirect(string website)`
+
+Exits the currently running website and loads the website with the URL `website`.
+Returns nothing.
