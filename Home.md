@@ -4,7 +4,9 @@ Here is a collection of documentation and tutorials for using and developing for
 
 ***
 
-Tutorials to come soon!
+Learn how to make your own website at the [Making a Server](https://github.com/1lann/Firewolf/wiki/Making-a-Server) tutorial!
+
+Making a Theme tutorial coming soon!
 
 Head over to the [API Documentation](https://github.com/1lann/Firewolf/wiki/Developer-API-Documentation) section in this Wiki to see the documentation on all the functions available to developers through the Firewolf Developer's API.
 
