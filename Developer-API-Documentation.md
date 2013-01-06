@@ -39,6 +39,10 @@ This is the complete documentation of all the API functions available to website
 
 `pastebinDownload(string code)`
 
+`loadImageFromServer(string imagePath)`
+
+`ioReadFileFromServer(string filePath)`
+
 ## Other
 `redirect(string website)`
 
@@ -121,6 +125,18 @@ Returns the file path the user selected to store the file at, or nil if the down
 
 Prompts the user to download a file with the code `code` from Pastebin.
 Returns the file path the user selected to store the file at, or nil if the download failed.
+
+
+`loadImageFromServer(string imagePath)`
+
+Gets an image from the current website's server with the path of `imagePath`, taken from the root of the server folder.
+Returns the loaded image from `paintutils.loadImage(image)`.
+
+
+`ioReadFileFromServer(string filePath)`
+
+Opens a file from the current website's server with the path of `filePath`, taken from the root of the server folder.
+Returns the file handle object that is returned by `io.open(file, mode)` in read mode.
 
 ## Other
 
