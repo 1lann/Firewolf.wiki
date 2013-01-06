@@ -20,6 +20,7 @@ This is the complete documentation of all the API functions available to website
 `lWrite(string text)`
 
 `rightPrint(string text)`
+
 `rPrint(string text)`
 
 `rightWrite(string text)`
@@ -50,19 +51,16 @@ Prints the string `text` to the center of the screen.
 Returns nothing.
 
 
-
 `centerWrite(string text) OR cWrite(string text)`
 
 Writes the string `text` to the center of the screen.
 Returns nothing.
 
 
-
 `leftPrint(string text) OR lPrint(string text)`
 
 Prints the string `text` to the left of the screen.
 Returns nothing.
-
 
 
 `leftWrite(string text) OR lWrite(string text)`
