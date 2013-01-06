@@ -3,7 +3,8 @@ This is the complete documentation of all the API functions available to website
 # Contents
 
 ## Drawing
-`centerPrint(string text)`\n
+`centerPrint(string text)`
+
 `cPrint(string text)`
 `centerWrite(string text)`
 `cWrite(string text)`
