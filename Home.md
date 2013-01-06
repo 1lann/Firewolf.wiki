@@ -6,6 +6,6 @@ Here is a collection of documentation and tutorials for using and developing for
 
 Tutorials to come soon!
 
-Head over to the [API Documentation](https://github.com/1lann/Firewolf/wiki/APIs) section in this Wiki to see the documentation on all the functions available to developers through the Firewolf Developer's API.
+Head over to the [API Documentation](https://github.com/1lann/Firewolf/wiki/Developer-API-Documentation) section in this Wiki to see the documentation on all the functions available to developers through the Firewolf Developer's API.
 
 Head over to the [Change Log](http://firewolf.webege.com/website/changelog.html) section on the Firewolf website to see a list of revisions, bug fixes, improvements and additions to each version of Firewolf.
