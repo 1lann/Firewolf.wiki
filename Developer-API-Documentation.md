@@ -129,14 +129,14 @@ Returns the file path the user selected to store the file at, or nil if the down
 
 `loadImageFromServer(string imagePath)`
 
-Gets an image from the current website's server with the path of `imagePath`, taken from the root of the server folder.
-Returns the loaded image from `paintutils.loadImage(image)`.
+Downloads an image from your server. The image must be inside the server folder. The `imagePath` is the path to the image, starting in the server folder.
+Returns the loaded image that is returned by `paintutils.loadImage(image)`. Returns nil if the download failed or if the image could not be found.
 
 
 `ioReadFileFromServer(string filePath)`
 
 Opens a file from the current website's server with the path of `filePath`, taken from the root of the server folder.
-Returns the file handle object that is returned by `io.open(file, mode)` in read mode.
+Returns the file handle object that is returned by `io.open(file, mode)` in read mode. Returns nil if the download failed or if the file could not be found.
 
 ## Other
 
