@@ -135,7 +135,7 @@ Returns the loaded image that is returned by `paintutils.loadImage(image)`. Retu
 
 `ioReadFileFromServer(string filePath)`
 
-Opens a file from the current website's server with the path of `filePath`, taken from the root of the server folder.
+Downloads a file from your server. The file must be inside the server folder. The `filePath` is the path to the file, starting in the server folder.
 Returns the file handle object that is returned by `io.open(file, mode)` in read mode. Returns nil if the download failed or if the file could not be found.
 
 ## Other
