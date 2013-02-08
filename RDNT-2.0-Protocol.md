@@ -47,7 +47,7 @@ return nil
 
 ## Server
 
-The server part of the RDNT 2.0 protocol works by checking whether the start of the url requested contains the server's server address, then responds accordingly.
+The server part of the RDNT 2.0 protocol works by checking whether the start of the url requested contains the server's server address, then responds accordingly. If the message is "firewolf.broadcast.dns.ping" then it responds with "firewolf-site:" followed by the server's website's URL.
 
 Example:
 ```
@@ -60,7 +60,7 @@ while true do
       -- Process
     end
   elseif mes == "firewolf.broadcast.dns.list" then
-    rednet.send(id, website)
+    rednet.send(id, "firewolf-site:" .. website)
   end
 end
 ```
