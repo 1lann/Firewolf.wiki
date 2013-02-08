@@ -44,3 +44,23 @@ while os.clock() - clock < 0.05 do
 end
 return nil
 ```
+
+## Server
+
+The server part of the RDNT 2.0 protocol works by checking whether the start of the url requested contains the server's server address, then responds accordingly.
+
+Example:
+```
+website = "example.com"
+while true do
+  id, mes = rednet.receive()
+  if mes:find("/") then
+    local a = mes:sub(1, mes:find("/") - 1)
+    if a == website then
+      -- Process
+    end
+  elseif mes == "firewolf.broadcast.dns.list" then
+    rednet.send(id, website)
+  end
+end
+```
