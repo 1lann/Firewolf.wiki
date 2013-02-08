@@ -8,7 +8,9 @@ The RDNT protocol dictates the way Firewolf sends and receives search and websit
 
 Search works by first broadcasting "firewolf.broadcast.dns.list" to all computers in modem range (using rednet.broadcast). Each running server then responds with something like "firewolf-site:www.test.com", where "www.test.com" is the URL of the site. The receiving client then parses this message, and stores all site URLs and corresponding website IDs into an array. The website IDs are required for downloading from a host.
 
-Note the getSearchResults function in Firewolf is fairly complicated due to several features. A simple example could be something like: ```
+Note the getSearchResults function in Firewolf is fairly complicated due to several features. A simple example could be something like: 
+
+```
 local sites = {}
 rednet.broadcast("firewolf.broadcast.dns.list")
 while true do
@@ -29,7 +31,9 @@ Get is the section of the RDNT 2.0 protocol which details how clients download f
 2. If the sent URL does contain a specified page, the beginning address is removed to find the page name. If the corresponding page was found in the data folder, then it is sent back to the requesting ID.
 3. A server will ignore the page serverapi (eg. "www.test.com/serverapi"), as the serverapi file is a reserved file for Firewolf, and can be used by developers to help them better program sites.
 
-Example code of a simple get script: ```
+Example code of a simple get script:
+
+```
 rednet.send(siteid, siteurl)
 local clock = os.clock()
 while os.clock() - clock < 0.05 do
