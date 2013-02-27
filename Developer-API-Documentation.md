@@ -27,8 +27,6 @@ This is the complete documentation of all the API functions available to website
 
 `rWrite(string text)`
 
-`clearArea()`
-
 ## User Input
 `prompt(table list[, string direction])`
 
@@ -41,12 +39,24 @@ This is the complete documentation of all the API functions available to website
 
 `loadImageFromServer(string imagePath)`
 
+`loadFileFromServer(string filePath)`
+
+`saveFileToUserComputer(string contents)`
+
 `ioReadFileFromServer(string filePath)`
+
+## Saving
+
+`saveDataFile(string path, string contents)`
+
+`readDataFile(string path)`
 
 ## Other
 `redirect(string website)`
 
-# Explanations
+`themeColor(string tag)`
+
+# Documentation
 
 ## Drawing
 `centerPrint(string text) OR cPrint(string text)`
@@ -82,12 +92,6 @@ Returns nothing.
 `rightWrite(string text) OR rWrite(string text)`
 
 Writes the string `text` to the right of the screen.
-Returns nothing.
-
-
-`clearArea()`
-
-Clears the screen, and redraws the address bar. `term.clear()` has the same effect.
 Returns nothing.
 
 ## User Input
@@ -133,6 +137,18 @@ Downloads an image from your server. The image must be inside the server folder.
 Returns the loaded image that is returned by `paintutils.loadImage(image)`. Returns nil if the download failed or if the image could not be found.
 
 
+`loadFileFromServer(string filePath)`
+
+Downloads a file from the server. The file must be inside the server folder. The `filePath` is the path to the file, starting in the server folder.
+Returns the contents of the file. Returns nil if the download failed or if the file could not be found.
+
+
+`saveFileToUserComputer(string contents)`
+
+Saves a file with the contents of `contents` to the user's computer, by prompting them.
+Returns the path the file was saved to, or nil if the file was chosen not to be saved.
+
+
 `ioReadFileFromServer(string filePath)`
 
 Downloads a file from your server. The file must be inside the server folder. The `filePath` is the path to the file, starting in the server folder.
@@ -144,3 +160,10 @@ Returns the file handle object that is returned by `io.open(file, mode)` in read
 
 Exits the currently running website and loads the website with the URL `website`.
 Returns nothing.
+
+
+`themeColor(string tag[, color default])` or `themeColour(string tag[, color default])`
+
+Returns the color in the current theme with the tag `tag`, or if the tag could not be found, it returns the optional color `default`, or if `default` is nil, then it returns white.
+`tag` is the tag name of a color in a Firewolf theme file, such as `background`, `top-box`, `bottom-box`, etc.
+For a full list, view the (How to make a theme)[http://...] tutorial.
