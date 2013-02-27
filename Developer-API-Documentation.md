@@ -165,7 +165,7 @@ Returns nil.
 `readDataFile(string path)`
 
 Returns the contents of a data file saved in the Firewolf data folder using the `saveDataFile` function above, or nil if the data file does not exist.
-If the path to the data file is needed to be specified, all data files are stored in `/.Firewolf_Data/website_data", and all slashes (/) in the path name are replaced with `$slazh$`.
+If the path to the data file is needed to be specified, all data files are stored in `/.Firewolf_Data/website_data`, and all slashes (/) in the path name are replaced with `$slazh$`.
 
 ## Other
 
