@@ -154,6 +154,19 @@ Returns the path the file was saved to, or nil if the file was chosen not to be 
 Downloads a file from your server. The file must be inside the server folder. The `filePath` is the path to the file, starting in the server folder.
 Returns the file handle object that is returned by `io.open(file, mode)` in read mode. Returns nil if the download failed or if the file could not be found.
 
+## Saving
+
+`saveDataFile(string path, string contents)`
+
+Temporarily saves a file to the computer in the Firewolf data folder, with the path `path`, and contents `contents`. Files saved here can be read using `readDataFile(string path)` below. Note all saved data files are removed when the website is exited, meaning they are not persistant across page loads.
+Returns nil.
+
+
+`readDataFile(string path)`
+
+Returns the contents of a data file saved in the Firewolf data folder using the `saveDataFile` function above, or nil if the data file does not exist.
+If the path to the data file is needed to be specified, all data files are stored in `/.Firewolf_Data/website_data", and all slashes (/) in the path name are replaced with `$slazh$`.
+
 ## Other
 
 `redirect(string website)`
@@ -166,4 +179,4 @@ Returns nothing.
 
 Returns the color in the current theme with the tag `tag`, or if the tag could not be found, it returns the optional color `default`, or if `default` is nil, then it returns white.
 `tag` is the tag name of a color in a Firewolf theme file, such as `background`, `top-box`, `bottom-box`, etc.
-For a full list, view the (How to make a theme)[http://...] tutorial.
+For a full list, view the [Making a Theme](https://github.com/1lann/Firewolf/wiki/Making-a-Theme) tutorial.
