@@ -56,6 +56,10 @@ This is the complete documentation of all the API functions available to website
 
 `themeColor(string tag)`
 
+`showBar()`
+
+`hideBar()`
+
 # Documentation
 
 ## Drawing
@@ -180,3 +184,11 @@ Returns nothing.
 Returns the color in the current theme with the tag `tag`, or if the tag could not be found, it returns the optional color `default`, or if `default` is nil, then it returns white.
 `tag` is the tag name of a color in a Firewolf theme file, such as `background`, `top-box`, `bottom-box`, etc.
 For a full list, view the [Making a Theme](https://github.com/1lann/Firewolf/wiki/Making-a-Theme) tutorial.
+
+`showBar()`
+
+Shows the address bar if it is hiding.
+
+`hideBar()`
+
+Hides the top address bar. Can be shown again by calling `showBar()`
