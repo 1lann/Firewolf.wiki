@@ -10,9 +10,8 @@ Example:
 `fwserver mysite.com`
 
 ## The server console
->! Once you run the server, you will be greeted by the console where information is displayed, and you can type commands for the server to perform.
-Command documentation:
-- `rednet <on or off>` - Allows or disallows rednet connections to the server, instead of direct connections. When rednet connections are allowed, it allows more people over a distance and in a network of repeaters to access your site. When rednet connections are disallowed, it can increase security but decreases the coverage of people able to access the site. Default: on.
-- `repeat <on or off>` - Whether for the server to repeat rednet messages. Turning this on allows more coverage to access other sites, however a high amount of servers which are repeating in an area with multiple repeaters can cause lag and slowdowns in the network. Therefore by default, this is turned off as of Firewolf 3.3. Default: off. 
+Once you run the server, you will be greeted by the console where information is displayed, and you can type commands for the server to perform.
+[View commands]
+
 
 ... TBC
