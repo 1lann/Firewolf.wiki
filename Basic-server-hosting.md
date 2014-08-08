@@ -11,7 +11,7 @@ Example:
 
 ## The server console
 Once you run the server, you will be greeted by the console where information is displayed, and you can type commands for the server to perform.
-[View commands]
+[Commands Reference](Commands-reference)
 
 
 ... TBC
