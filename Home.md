@@ -4,6 +4,10 @@ Welcome to the Firewolf Wiki Site!
 
 Here is a collection of documentation and tutorials for using and developing for Firewolf.
 
+## Basic server hosting
+
+Learn how to get your server started up and running in minutes, including all of the extra easy to use bonus features. [View documentation]
+
 ## Client API
 
 Learn how to use the Client API to do even more with your sites! Including downloading files from the server and loading images from the server. See [View documentation]
@@ -11,10 +15,6 @@ Learn how to use the Client API to do even more with your sites! Including downl
 ## Firewolf Markup Language
 
 Learn how to use FWML, an easy way to rapidly make static sites. [View documentation]
-
-## Basic server hosting
-
-Learn how to get your server started up and running in minutes, including all of the extra easy to use bonus features. [View documentation]
 
 ## Server API
 
