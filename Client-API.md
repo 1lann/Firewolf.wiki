@@ -4,7 +4,7 @@ You can use these functions on Lua pages.
  
 `firewolf.version` - The Firewolf Browser's version as a string. Ex: `3.4`
 
-`firewolf.domain` - The domain name of the server. Ex: `mysite.com`
+`firewolf.domain` - The domain name of the site. Ex: `mysite.com`
 
 `center(text)` - Center writes text.
 
