@@ -7,7 +7,7 @@ You can use these functions on Lua pages.
 `firewolf.redirect(url)` - Redirects the browser to another url, For example: `firewolf.redirect("mysite.com/page")`
 
 `firewolf.download(url)` - Downloads a file to the /downloads folder from the server.
-<br>_Returns: success(bool), message(file path/error message)_. See example below.
+<br>Returns: _boolean_ success, _string_ file path/error message. See example below.
 
 ## Examples
 `firewolf.download(url)`
