@@ -18,7 +18,7 @@ You can use these functions on Lua pages.
 <br>Returns: _string_ string the server responded with, otherwise false if error. See example below.
 
 ## Examples
-`firewolf.download(url)`:
+`firewolf.download(url):`
 ```lua
 local success, msg = firewolf.download("mysite.com/myprogram")
 -- This would be hosted on the server directory as 
@@ -30,7 +30,7 @@ else
 end
 ```
 <br>
-`firewolf.loadImage(url)`
+`firewolf.loadImage(url):`
 ```lua
 local image, error = firewolf.loadImage("mysite.com/image")
 if image then
@@ -41,7 +41,7 @@ else
 end
 ```
 <br>
-`firewolf.query(url, [vars])`
+`firewolf.query(url, [vars]):`
 
 Vars should be a dictionary array, like: `{["cat"] = "meow", ["dog"] = "woof"}`. All objects in the array should be strings, else they would be converted to strings. The [Server API](Server-API) will be able to receive this dictionary array as a parameter to the handler function.
 ```lua
