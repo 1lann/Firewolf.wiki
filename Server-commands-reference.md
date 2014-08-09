@@ -1,4 +1,3 @@
-# Server commands reference
 - `password <password>` - Sets/changes the password of the server and automatically locks the server upon run. The password cannot be removed once set.
 - `lock` - Locks the server, presents the user with a lock screen and requests for the password.
 - `exit` - Exits and stops Firewolf Server.
