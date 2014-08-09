@@ -1,4 +1,4 @@
-<h1 color=red>NOTICE: The Server API is subject to change at any moment</h1> <span style="color:red;">make something red</span>
+<h1 color=red>NOTICE: The Server API is subject to change at any moment</h1>
 
 ## Introduction
 The Server API allows you to interact and send messages between the client and the server, allowing you to do all sorts of things from forms and login prompts to chatrooms. The Server and Client API both take advantage of Firewolf's fast and encrypted networking system.
