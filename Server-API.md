@@ -20,7 +20,7 @@ To use the Server API, first, create a file in your server domain directory name
 `server.handleRequest(page, func)`
 
 ### page
-"page" is a string that specifies the the pages requested to run the function func. The page must be the page right after the domain root.
+"page" is a string that specifies the pages requested to run the function "func". The page must be the page right after the domain root.
 <br>Examples:
 ```lua
 server.handleRequest("cat", myFunction)
