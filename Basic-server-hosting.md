@@ -24,9 +24,12 @@ The server console displays log information, including requests for a page, a re
 ## Editing server files
 ### Editing and special files
 You can edit the server files by typing in `edit` in the server console. You can create files and folders for pages on your server. 
-<br>There are three special files, the first one is `index`, the index file for your server and is what people see when they load your website's home page.
-<br>The second file is `not-found`, the custom page not found file you can use.
-<br>The third special file is `server_api` which isn't automatically generated and you'll need to create it yourself, if you would like to use the [Server API](Server-API). Note that people **cannot** access the server_api file by going to `rdnt://mysite.com/server_api`.
+
+There are three special files, the first one is `index`, the index file for your server and is what people see when they load your website's home page.
+
+The second file is `not-found`, the custom page not found file you can use.
+
+The third special file is `server_api` which isn't automatically generated and you'll need to create it yourself, if you would like to use the [Server API](Server-API). Note that people **cannot** access the server_api file by going to `rdnt://mysite.com/server_api`.
 
 ### Lua script pages
 Files by default on the server are just simply Lua scripts like any other program. Just write a program like what you normally would, with prints, term functions, etc.
