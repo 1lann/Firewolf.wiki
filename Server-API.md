@@ -44,10 +44,10 @@ server.handleRequest("not-found", myFunction)
 Will match every "page not found" request
 <br>
 <br>
-If you need to filter the results, you can make your function filter it out. Firewolf server will only respond with content if your function returns anything. See the next section for more information.
+If you need to filter the results, you can make your function filter it out. The Firewolf server will only respond with content if your function returns a string. See the next section for more information.
 
 ### func
-Firewolf server will run the function provided with 2 arguments, the raw page request, and the query variables in a dictionary table, if any. If the function returns anything, the request will be overridden from what would have happened if there was no server_api, and would respond with the data the function returned. If the function returns nil, Firewolf server will continue and respond with whatever it would normally respond with.
+The Firewolf server will run the function provided with 2 arguments, the raw page request, and the query variables in a dictionary table, if any. If the function returns anything, the request will be overridden from what would have happened if there was no server_api, and would respond with the data the function returned. If the function returns nil, Firewolf server will continue and respond with whatever it would normally respond with.
 
 You can also change the header of the response by returning a second variable. At this moment, the header can only be changed to "fwml"
 
