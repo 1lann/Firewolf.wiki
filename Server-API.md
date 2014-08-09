@@ -1,0 +1,2 @@
+## Introduction
+The Server API allows you to take over and handle requests to the server, along with variables sent by firewolf.query or even variables embedded in redirect urls, see the firewolf.query notice at the bottom of [Client API](Client-API#examples)
