@@ -14,7 +14,7 @@ You can use these functions on Lua pages.
 `firewolf.loadImage(url)` - Loads an image as returned by `paintutils.loadImage(path)` from the server.
 <br>Returns: _image_ image, _string_ error message. See example below.
 
-`firewolf.query(url, [vars])` - Sends a request/query to the server and returns the text sent back from the server, recommended to be used in conjunction with the [Server API](Server-API). `vars` is a table to be sent along with the url request, more information in the example below.
+`firewolf.query(url, [vars])` - Sends a request/query to the server and returns the text sent back from the server, recommended to be used in conjunction with the [Server API](Server-API). `vars` is a table to be sent along with the url request, more information below.
 <br>Returns: _string_ string the server responded with, otherwise false if error. See example below.
 
 ## Examples
@@ -42,13 +42,15 @@ end
 ```
 
 `firewolf.query(url, [vars])`
+Vars should be a dictionary array, like: {["cat"] = "meow", ["dog"] = "woof"}. All objects in the array should be strings, else they would be converted to strings. The [Server API](Server-API) will be able to receive this dictionary array as a parameter to the handler function.
 ```lua
--- Vars should be a dictionary array, like: {["cat"] = "meow", ["dog"] = "woof"}
-local resp = firewolf.query("mysite.com/query")
---[[ Note that the vars in the query are just like POST appended urls you
-see in PHP. So if I were to use the dictionary example above, what is really
-happening is that it's sending to the server: mysite.com/query?cat=meow&dog=woof.
-The contents are automatically encoded, and the Server API automatically turns
-it back into a dictionary array. This is just a reference for people wanting to
-do something special/making their own Server software.]]
+vars = {["cat"] = "meow", ["dog"] = "woof"}
+local resp = firewolf.query("mysite.com/query", vars)
+if resp then
+    print("Server responded with: " .. resp)
+else
+    print("Error when querying server!")
+end
 ```
+Notices with firewolf.query:
+The vars in the query are just like POST appended urls you see in PHP. So if I were to use the dictionary example above, what is really happening is that it's sending to the server: mysite.com/query?cat=meow&dog=woof. The contents are automatically encoded, and the Server API automatically turns it back into a dictionary array. This is just a reference for people wanting to do something special/making their own server software.
