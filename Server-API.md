@@ -37,12 +37,12 @@ mysite.com/cat/meow?dog=woof
 server.handleRequest("/", myFunction)
 ```
 Will match every request
-<br>
+<br><br>
 ```lua
 server.handleRequest("not-found", myFunction)
 ```
 Will match every "page not found" request
-
+<br<br>
 If you need to filter the results, you can make your function filter it out. Firewolf server will only respond with content if your function returns anything. See the next section for more information.
 
 ### func
