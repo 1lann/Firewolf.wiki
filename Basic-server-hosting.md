@@ -44,7 +44,7 @@ My page at `fw_servers/mysite.com/index` can be accessed by the browser through 
 
 My page at `fw_servers/mysite.com/index.fwml` can also be accessed using `rdnt://mysite.com` (Note that Lua files have priority over FWML)
 
-My page at `fw_servers/mysite.com/not-found` or at `fw_servers/mysite.com/not-found.fwml` are my custom page not found pages, what users will be directed to if the page they requested could not be found.
+My page at `fw_servers/mysite.com/not-found` or at `fw_servers/mysite.com/not-found.fwml` is my custom "page not found" pages, what users will be directed to if the page they requested could not be found.
 
 My page at `fw_servers/mysite.com/about` or at `fw_servers/mysite.com/about.fwml` like above, can both be accessed using `rdnt://mysite.com/about`.
 
