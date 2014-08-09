@@ -28,10 +28,10 @@ You can edit the server files by typing in `edit` in the server console. You can
 ### Lua script pages
 Files by default on the server are just simply Lua scripts like any other program. Just write a program like what you normally would, with prints, term functions, etc.
 
-Some useful functions have also been added in! See the [Client API](Client-API). However, some functions have also been disabled for security purposes, including os.queueEvent, fs operations, and some os and shell functions.
+Some useful functions have also been added in! See the [Client API documentation](Client-API). However, some functions have also been disabled for security purposes, including os.queueEvent, fs operations, and some os and shell functions.
 
 ### Firewolf Markup pages
-Pages on the server can also be Firewolf Markup files, if you append a `.fwml` extension at the end of it. You can access the page in the browser as if it doesn't have a .fwml extension at the end of it. Firewolf Markup files use Firewolf Markup Language instead of Lua to serve pages. See (Firewolf Markup Language documentation)[Firewolf-Markup-Language] for more information.
+Pages on the server can also be Firewolf Markup files, if you append a `.fwml` extension at the end of it. You can access the page in the browser as if it doesn't have a .fwml extension at the end of it. Firewolf Markup files use Firewolf Markup Language instead of Lua to serve pages. See [Firewolf Markup Language documentation](Firewolf-Markup Language) for more information.
 
 ### Example structure:
 My page at `fw_servers/mysite.com/index` can be accessed by the browser through `rdnt://mysite.com`
