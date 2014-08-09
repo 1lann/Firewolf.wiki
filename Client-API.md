@@ -14,7 +14,7 @@ You can use these functions on Lua pages.
 `firewolf.loadImage(url)` - Loads an image as returned by `paintutils.loadImage(path)` from the server.
 <br>Returns: _image_ image, _string_ error message. See example below.
 
-`firewolf.query(url, [vars])` - Sends a request/query to the server and returns the text sent back from the server, recommended to be used in conjunction with the [Server API](Server-API). `vars` is a table to be sent along with the url request, more information below.
+`firewolf.query(url, [vars])` - Sends a request/query/data to the server and returns the text sent back from the server, recommended to be used in conjunction with the [Server API](Server-API) to make things like forms and logins. `vars` is a table to be sent along with the url request, more information below.
 <br>Returns: _string_ string the server responded with, otherwise false if error. See example below.
 
 ## Examples
