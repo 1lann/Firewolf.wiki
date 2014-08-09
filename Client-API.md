@@ -43,7 +43,7 @@ end
 <br>
 `firewolf.query(url, [vars]):`
 
-Vars should be a dictionary array, like: `{["cat"] = "meow", ["dog"] = "woof"}`. All objects in the array should be strings, else they would be converted to strings. The [Server API - Queries](Server-API#queries) will be able to receive this dictionary array as a parameter to the handler function.
+Vars should be a dictionary array, like: `{["cat"] = "meow", ["dog"] = "woof"}`. All objects in the array should be strings, else they would be converted to strings. The [Server API](Server-API#queries) will be able to receive this dictionary array as a parameter to the handler function.
 ```lua
 vars = {["cat"] = "meow", ["dog"] = "woof"}
 local resp = firewolf.query("mysite.com/query", vars)
