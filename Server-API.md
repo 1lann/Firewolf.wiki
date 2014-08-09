@@ -67,8 +67,8 @@ end
 server.handleRequest("cat", myFunction)
 ````
 
-A request of `mysite.com/cat` will call `myFunction("cat", nil)`
-A request of `mysite.com/cat?dog=woof` will call `myFunction("cat?dog=woof", {["dog"]="woof"})`
-A request of `mysite.com/cat/meow?dog=woof` will call `myFunction("cat/meow?dog=woof", {["dog"]="woof"})`
+A request of `mysite.com/cat` will call `myFunction("cat", nil)`<br>
+A request of `mysite.com/cat?dog=woof` will call `myFunction("cat?dog=woof", {["dog"]="woof"})`<br>
+A request of `mysite.com/cat/meow?dog=woof` will call `myFunction("cat/meow?dog=woof", {["dog"]="woof"})`<br>
 
 ## Examples
