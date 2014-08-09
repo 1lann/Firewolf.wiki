@@ -1,8 +1,10 @@
 ## Client API functions
 You can use these functions on Lua pages.
 
+ 
+`firewolf.version` - The Firewolf Browser's version as a string. Ex: `3.4`
 
-`firewolf.version` - Returns the Firewolf Browser's version as a string.
+`firewolf.domain` - The domain name of the server. Ex: `mysite.com`
 
 `center(text)` - Center writes text.
 
