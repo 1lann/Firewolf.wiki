@@ -12,7 +12,7 @@ Having a new line character in the FWML file will not move the text to a new lin
 
 FWML pages are automatically scrollable.
 
-FWML also does not have text-wrapping.
+FWML does **not** have automatic text-wrapping.
 
 ## Blocks
 Most blocks do not have an ending block, they're really just like running a function. Here are the list of blocks:
