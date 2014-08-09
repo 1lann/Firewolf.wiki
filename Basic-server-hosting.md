@@ -30,7 +30,7 @@ Files on the server are just simply Lua scripts like any other program. Just wri
 
 Files on the server can also be Firewolf Markup files, if you append a `.fwml` extension at the end of it. You can access the page in the browser as if it doesn't have a .fwml extension at the end of it. Firewolf Markup files use Firewolf Markup Language instead of Lua to serve pages. See (Firewolf Markup Language documentation)[Firewolf-Markup-Language] for more information.
 
-Example structure:
+### Example structure:
 My page at `fw_servers/mysite.com/index` can be accessed by the browser through `rdnt://mysite.com`
 
 My page at `fw_servers/mysite.com/index.fwml` can also be accessed using `rdnt://mysite.com` (Note that Lua files have priority over FWML)
