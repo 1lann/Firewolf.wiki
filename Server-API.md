@@ -1,11 +1,11 @@
 ## Introduction
-The Server API allows you to interact and send messages between the client and the server, allowing you to do all sorts of things from forms, login prompts to chatrooms. The Server and Client API both take advantage of Firewolf's fast and encrypted networking system.
+The Server API allows you to interact and send messages between the client and the server, allowing you to do all sorts of things from forms and login prompts to chatrooms. The Server and Client API both take advantage of Firewolf's fast and encrypted networking system.
 
 ## Queries
-Queries is the core of sending data from the client to the server, think of it like AJAX for Firewolf. Queries work like appending variables to the URLs, just like what you see in PHP. Example: `mysite.com/query?cat=meow&dog=woof` The Server API automatically decodes the variables on the handler call (See below). These queries bring unlimited possibilities for what you can do between the client and server.
+Queries are the core of sending data from the client to the server. Think of it like AJAX for Firewolf. Queries work like appending variables to the URLs, just like what you see in PHP. Example: `mysite.com/query?cat=meow&dog=woof` The Server API automatically decodes the variables on the handler call (See below). 
 
 ## Setup
-To use the Server API, first create a file in your server domain directory named "server_api", inside there you stick your functions and code for the Server API, that's it!
+To use the Server API, first, create a file in your server domain directory named "server_api". Inside there you stick your functions and code for the Server API, that's it!
 
 ## Functions
 `server.domain` - Returns the server's domain. Ex: `print(server.domain) -- mysite.com
