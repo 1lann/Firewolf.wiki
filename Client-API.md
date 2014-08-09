@@ -29,7 +29,7 @@ else
     print("Error while downloading file: " .. msg)
 end
 ```
-
+<br>
 `firewolf.loadImage(url)`
 ```lua
 local image, error = firewolf.loadImage("mysite.com/image")
@@ -40,8 +40,9 @@ else
     print("Could not load image: " .. error)
 end
 ```
-
+<br>
 `firewolf.query(url, [vars])`
+
 Vars should be a dictionary array, like: {["cat"] = "meow", ["dog"] = "woof"}. All objects in the array should be strings, else they would be converted to strings. The [Server API](Server-API) will be able to receive this dictionary array as a parameter to the handler function.
 ```lua
 vars = {["cat"] = "meow", ["dog"] = "woof"}
