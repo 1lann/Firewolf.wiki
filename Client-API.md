@@ -10,7 +10,7 @@ You can use these functions on Lua pages.
 <br>Returns: _boolean_ success, _string_ file path/error message. See example below.
 
 ## Examples
-`firewolf.download(url)`
+`firewolf.download(url)`:
 ```lua
 local success, msg = firewolf.download("mysite.com/myprogram")
 if success then
