@@ -54,4 +54,4 @@ else
 end
 ```
 Notices with firewolf.query:
-The vars in the query are just like POST appended urls you see in PHP. So if I were to use the dictionary example above, what is really happening is that it's sending to the server: mysite.com/query?cat=meow&dog=woof. The contents are automatically encoded, and the Server API automatically turns it back into a dictionary array. This is just a reference for people wanting to do something special/making their own server software.
+<br>The vars in the query are just like POST appended urls you see in PHP. So if I were to use the dictionary example above, what is really happening is that it's sending to the server: mysite.com/query?cat=meow&dog=woof. The contents are automatically encoded, and the Server API automatically turns it back into a dictionary array. This is just a reference for people wanting to do something special/making their own server software.
