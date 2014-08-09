@@ -4,6 +4,10 @@ Welcome to the Firewolf Wiki Site!
 
 Here is a collection of documentation and tutorials for using and developing Firewolf sites. This documentation is for the latest version of Firewolf, Firewolf 3.4. Make sure your client and server are up-to-date by going to `rdnt://update` on the client, or entering `update` on the server.
 
+Pastebin links:
+- Client: http://pastebin.com/nWxDpy7u
+- Server: http://pastebin.com/hi4xFVxn
+
 ## Basic server hosting
 
 Learn how to get your server started up and running in minutes, including all of the extra easy to use bonus features.
