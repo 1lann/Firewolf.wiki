@@ -10,21 +10,21 @@ You can use these functions on Lua pages.
 
 `firewolf.redirect(url)` - Redirects the browser to another url, For example: `firewolf.redirect("mysite.com/page")` See [Server API - Queries](Server-API#queries) and `firewolf.encode(vars)` for advanced usage.
 
-`firewolf.download(url)` - Downloads a file to the /downloads folder from the server.
+`firewolf.download(page)` - Downloads a file from the connected server to the /downloads folder from the server.
 <br>Returns: _boolean_ success, _string_ file path/error message. See example below.
 
-`firewolf.loadImage(url)` - Loads an image as returned by `paintutils.loadImage(path)` from the server.
+`firewolf.loadImage(page)` - Loads an image as returned by `paintutils.loadImage(path)` from the server.
 <br>Returns: _image_ image, _string_ error message. See example below.
 
-`firewolf.encode(vars)` - Encodes the dictionary table into the URL query format, the same way `firewolf.query(url, [vars])` does it. For custom redirect requests, or for other things. See [Server API - Queries](Server-API#queries) for more information. See example below.
+`firewolf.encode(vars)` - Encodes the dictionary table into the URL query format, the same way `firewolf.query(page, [vars])` does it. For custom redirect requests, or for other things. See [Server API - Queries](Server-API#queries) for more information. See example below.
 
-`firewolf.query(url, [vars])` - Sends a request/query/data to the server and returns the text sent back from the server, recommended to be used in conjunction with the [Server API](Server-API) to make things like forms and logins. `vars` is a dictionary table to be sent along with the url request, See [Server API - Queries](Server-API#queries) for more information.
+`firewolf.query(page, [vars])` - Sends a request/query/data to the server and returns the text sent back from the server, recommended to be used in conjunction with the [Server API](Server-API) to make things like forms and logins. `vars` is a dictionary table to be sent along with the url request, See [Server API - Queries](Server-API#queries) for more information.
 <br>Returns: _string_ string the server responded with, otherwise false if error. See example below.
 
 ## Examples
-`firewolf.download(url):`
+`firewolf.download(page):`
 ```lua
-local success, msg = firewolf.download("mysite.com/myprogram")
+local success, msg = firewolf.download("myprogram")
 -- This would be hosted on the server directory as 
 -- /fw_servers/mysite.com/myprogram
 if success then
@@ -34,9 +34,9 @@ else
 end
 ```
 <br>
-`firewolf.loadImage(url):`
+`firewolf.loadImage(page):`
 ```lua
-local image, error = firewolf.loadImage("mysite.com/image")
+local image, error = firewolf.loadImage("image")
 if image then
     -- Draws the image in the top left corner
     paintutils.drawImage(image, 1, 1)
@@ -54,12 +54,12 @@ local resp = firewolf.encode(vars)
 print(resp) -- ?cat=meow&dog=woof
 ```
 <br>
-`firewolf.query(url, [vars]):`
+`firewolf.query(page, [vars]):`
 
 See `firewolf.encode(vars)` for use of vars
 ```lua
 vars = {["cat"] = "meow", ["dog"] = "woof"}
-local resp = firewolf.query("mysite.com/query", vars)
+local resp = firewolf.query("query", vars)
 if resp then
     print("Server responded with: " .. resp)
 else
