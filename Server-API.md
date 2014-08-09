@@ -14,7 +14,7 @@ To use the Server API, first create a file in your server domain directory named
 
 `server.handleRequest(page, func)` - Runs the function provided when matching pages are requested. See below for more information.
 
-`server.applyTemplate(vars, template)` - Applies "vars" to the file path of a template file
+`server.applyTemplate(vars, templatePath)` - Applies "vars" to the template file located at the "templatePath", and returns it. If file does not exist, returns false.
 
 ## Handling Requests
 `server.handleRequest(page, func)`
@@ -71,4 +71,61 @@ A request of `mysite.com/cat` will call `myFunction("cat", nil)`<br>
 A request of `mysite.com/cat?dog=woof` will call `myFunction("cat?dog=woof", {["dog"]="woof"})`<br>
 A request of `mysite.com/cat/meow?dog=woof` will call `myFunction("cat/meow?dog=woof", {["dog"]="woof"})`<br>
 
+## Templates
+`server.applyTemplate(vars, templatePath)` - Returns applied template, or false if file does not exist.
+
+Templates are files stored on the server, which can be anywhere on the server computer, to be read and have portions of it replaced as a canned response where only certain parts need to change with the use of specifying a dictionary table. What happens is that the template file is read, and everything in the vars table's key's variable key is replaced with the variable in the table. The variable key is `##varname##`. Here's an example:
+```lua
+-- Let's say this is stored under /templates/example
+print("##hello##")
+```
+
+which then can be used in the Server API like
+```lua
+local resp = server.applyTemplate({["hello"] = "bonjour"}, "/templates/example")
+print(resp) -- Prints out: print("bonjour")
+```
+
+These can be more complex with different variables, such like:
+```
+-- Stored in /templates/profile-example
+print("Your name is: ##name##")
+print("Your birthday is on: ##birthday##")
+print("Your pet: ##pet##")
+```
+
+which applied looks like:
+```lua
+local myFunction = function()
+    local profile = {}
+    profile.name = "1lann"
+    profile.birthday = "January 28th"
+    profile.pet = "None"
+    return server.applyTemplate(profile, "/templates/profile-example")
+end
+... attach handler, etc.
+```
+
+The above is one example which can be applied to `firewolf.redirect(url .. firewolf.encode(vars))` to redirect people with variables sent to the server, which the server can use to construct a page with.
+
 ## Examples
+### Custom page not found
+
+Stored in /templates/not-found. In this example, it is a FWML document.
+```
+[br][br][=]
+The page "##page##" could not be found![br]
+Please make sure you typed in the URL correctly[br]
+[br][br]
+[c lightBlue]
+[newlink ##domain##]Click here to return to the homepage[endlink]
+```
+<br>
+The "server_api" file
+```lua
+server.handleRequest("not-found", function(page)
+    cleanPage = page:match("^[^%?]+")
+    local vars = {page = page, domain = server.domain}
+    return server.applyTemplate(vars, "/templates/not-found"), "fwml"
+end)
+```
