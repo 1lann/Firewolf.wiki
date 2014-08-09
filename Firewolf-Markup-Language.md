@@ -1,4 +1,3 @@
-# Firewolf Markup Language
 ## Introduction
 As you probably already know, Firewolf Markup Language is to make static websites quickly and easily. It includes scrolling and ability to create links in your pages.
 
