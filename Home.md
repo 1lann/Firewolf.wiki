@@ -8,7 +8,7 @@ Here is a collection of documentation and tutorials for using and developing for
 
 Learn how to get your server started up and running in minutes, including all of the extra easy to use bonus features. [View documentation](Basic-server-hosting)
 
-Server command reference [here](Server-command-reference)
+Server command reference here: [View documentation](Server-command-reference)
 
 ## Client API
 
