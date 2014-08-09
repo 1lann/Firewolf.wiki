@@ -42,7 +42,8 @@ Will match every request
 server.handleRequest("not-found", myFunction)
 ```
 Will match every "page not found" request
-<br<br>
+<br>
+<br>
 If you need to filter the results, you can make your function filter it out. Firewolf server will only respond with content if your function returns anything. See the next section for more information.
 
 ### func
