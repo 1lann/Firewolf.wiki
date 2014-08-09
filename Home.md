@@ -10,7 +10,7 @@ Learn how to get your server started up and running in minutes, including all of
 
 [View basic server hosting documentation](Basic-server-hosting)
 
-[View server command reference](Server-command-reference)
+[View server commands reference](Server-command-reference)
 
 ## Client API
 
