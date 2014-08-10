@@ -10,7 +10,7 @@ Queries are the core of sending data from the client to the server. Think of it 
 To use the Server API, first, create a file in your server domain directory named "server_api". Inside there you stick your functions and code for the Server API, that's it!
 
 ## Functions
-`server.domain` - Returns the server's domain. Ex: `print(server.domain) -- mysite.com
+`server.domain` - Returns the server's domain. Ex: `print(server.domain) -- mysite.com`
 
 `server.log(text)` - Logs the text to the server console
 
