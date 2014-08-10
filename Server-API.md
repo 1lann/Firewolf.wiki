@@ -18,6 +18,8 @@ To use the Server API, first, create a file in your server domain directory name
 
 `server.applyTemplate(vars, templatePath)` - Applies "vars" to the template file located at the "templatePath", and returns it. If file does not exist, returns false.
 
+`server.runCoroutine(func)` - Runs the function as a coroutine along with the server. Can be called multiple times, and will be stacked.
+
 ## Handling Requests
 `server.handleRequest(page, func)`
 
