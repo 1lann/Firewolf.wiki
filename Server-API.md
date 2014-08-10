@@ -113,7 +113,7 @@ The above is one example which can be applied to `firewolf.redirect(url .. firew
 ## Examples
 ### Custom page not found
 
-Stored in /templates/not-found. In this example, it is a FWML document.
+Stored in /templates/not-found (Meaning it's in the computer's root directory). In this example, it is a FWML document.
 ```
 [br][br][=]
 The page "##page##" could not be found![br]
