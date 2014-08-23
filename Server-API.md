@@ -130,6 +130,6 @@ The "server_api" file
 server.handleRequest("not-found", function(page)
     cleanPage = page:match("^[^%?]+")
     local vars = {page = page, domain = server.domain}
-    return server.applyTemplate(vars, "/templates/not-found"), "fwml")
+    return server.applyTemplate(vars, "/templates/not-found"), "fwml"
 end)
 ```
