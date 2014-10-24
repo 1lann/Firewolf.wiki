@@ -127,7 +127,7 @@ The "server_api" file
 ```lua
 server.handleRequest("not-found", function(page)
     cleanPage = page:match("^[^%?]+")
-    local vars = {page = page, domain = server.domain}
+    local vars = {page = cleanPage, domain = server.domain}
     return server.applyTemplate(vars, "/templates/not-found"), "fwml"
 end)
 ```
