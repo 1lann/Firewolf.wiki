@@ -79,7 +79,7 @@ A request of `mysite.com/cat/meow?dog=woof` will call `myFunction("cat/meow?dog=
 Templates are files stored on the server, which can be anywhere on the server computer, to be read and have portions of it replaced as a canned response where only certain parts need to change with the use of specifying a dictionary table. What happens is that the template file is read, and everything in the vars table's key's variable key is replaced with the variable in the table. The variable key is `##varname##`. Here's an example:
 ```lua
 -- Let's say this is stored under /templates/example
-print("##hello##")
+print("{{hello}}")
 ```
 
 which then can be used in the Server API like
@@ -91,9 +91,9 @@ print(resp) -- Prints out: print("bonjour")
 These can be more complex with different variables, such like:
 ```
 -- Stored in /templates/profile-example
-print("Your name is: ##name##")
-print("Your birthday is on: ##birthday##")
-print("Your pet: ##pet##")
+print("Your name is: {{name}}")
+print("Your birthday is on: {{birthday}}")
+print("Your pet: {{pet}}")
 ```
 
 which applied looks like:
