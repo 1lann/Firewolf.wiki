@@ -116,11 +116,11 @@ The above is one example which can be applied to `firewolf.redirect(url .. firew
 Stored in /templates/not-found (Meaning it's in the computer's root directory). In this example, it is a FWML document.
 ```
 [br][br][=]
-The page "##page##" could not be found![br]
+The page "{{page}}" could not be found![br]
 Please make sure you typed in the URL correctly[br]
 [br][br]
 [c lightBlue]
-[newlink ##domain##]Click here to return to the homepage[endlink]
+[newlink {{domain}}]Click here to return to the homepage[endlink]
 ```
 <br>
 The "server_api" file
