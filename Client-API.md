@@ -10,7 +10,7 @@ You can use these functions on Lua pages.
 
 `firewolf.redirect(url)` - Redirects the browser to another url, For example: `firewolf.redirect("mysite.com/page")` See [Server API - Queries](Server-API#queries) and `firewolf.encode(vars)` for advanced usage.
 
-`firewolf.download(page)` - Downloads a file from the connected server to the /downloads folder from the server.
+`firewolf.download(page)` - Downloads a file from the connected server to the /downloads folder on the client.
 <br>Returns: _boolean_ success, _string_ file path/error message. See example below.
 
 `firewolf.loadImage(page)` - Loads an image as returned by `paintutils.loadImage(path)` from the server.
