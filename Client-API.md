@@ -23,6 +23,7 @@ You can use these functions on Lua pages.
 
 ## Examples
 `firewolf.download(page):`
+
 ```lua
 local success, msg = firewolf.download("myprogram")
 -- This would be hosted on the server directory as 
@@ -34,7 +35,9 @@ else
 end
 ```
 <br>
+
 `firewolf.loadImage(page):`
+
 ```lua
 local image, error = firewolf.loadImage("image")
 if image then
@@ -45,15 +48,18 @@ else
 end
 ```
 <br>
+
 `firewolf.encode(vars):`
 
 Vars should be a dictionary table, like: `{["cat"] = "meow", ["dog"] = "woof"}`. All objects in the table should be strings, else they would be converted to strings. The [Server API](Server-API#queries) will be able to receive this dictionary table as a parameter to the handler function.
+
 ```lua
 vars = {["cat"] = "meow", ["dog"] = "woof"}
 local resp = firewolf.encode(vars)
 print(resp) -- ?cat=meow&dog=woof
 ```
 <br>
+
 `firewolf.query(page, [vars]):`
 
 See `firewolf.encode(vars)` for use of vars
